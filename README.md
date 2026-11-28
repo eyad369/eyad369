@@ -22,3 +22,4 @@ A retrieval-augmented assistant that answers questions about Egyptian labor law 
 ## Connect
 
 - LinkedIn: https://www.linkedin.com/in/eyad-wael-4215112b1/
+- Portfolio: https://eyad369.github.io/
